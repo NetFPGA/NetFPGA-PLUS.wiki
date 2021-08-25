@@ -11,7 +11,7 @@ Firstly, you need to compile NetFPGA-PLUS hardware IP cores.
 #### reference_switch, reference_switch_lite, and reference_router
 You need to connect NF_PLUS card to a commercial NIC.
 Connection information is stored in
-***${NF_PLUS}/hw/projects/${proj_name}/test/connections/conn*** .
+***${NF_PLUS}/hw/projects/${proj_name}/test/connections/conn*** and must be aligned with the physical connection setup.
 You can see the file contents like below.
 ```
 nf0:eth1
