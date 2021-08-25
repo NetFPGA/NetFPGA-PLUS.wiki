@@ -3,8 +3,8 @@
 
 Download the project repository.
 ```
-# git clone git@github.com:NetFPGA/NetFPGA-PLUS.git
-# git clone https://github.com/netfpga/NetFPGA-PLUS.git
+$ git clone git@github.com:NetFPGA/NetFPGA-PLUS.git
+$ git clone https://github.com/netfpga/NetFPGA-PLUS.git
 ```
 
 Check that you have a proper Vivado version (2020.2).
@@ -16,13 +16,13 @@ source /[installation_folder]/Xilinx/Vivado/2020.2/settings64.sh
 Modify `NetFPGA-PLUS/tools/settings.sh` to match your environment and source it.
 
 ```
-# vim tools/settings.sh
+$ vim tools/settings.sh
 ### User defined
 export NFPLUS_FOLDER=${HOME}/NetFPGA-PLUS
 export BOARD_NAME=au280
 export NF_PROJECT_NAME=reference_switch
 
-# source tools/settings.sh
+$ source tools/settings.sh
 ```
 
 | Supported FPGA Card      | BOARD_NAME |
@@ -37,10 +37,10 @@ Download [Xilinx Application 1151 CAM](https://www.xilinx.com/member/forms/downl
 Copy it to two locations in the library and run command `make update` respectively (more details [here](https://github.com/NetFPGA/NetFPGA-SUME-public/wiki/NetFPGA-SUME-TCAM-IPs)).
 
 ```
-# cp xapp1151_Param_CAM.zip $NFPLUS_FOLDER/hw/lib/xilinx/cam_v1_1_0/
-# make -C $NFPLUS_FOLDER/hw/lib/xilinx/cam_v1_1_0/ update
-# cp xapp1151_Param_CAM.zip $NFPLUS_FOLDER/hw/lib/xilinx/tcam_v1_1_0/
-# make -C $NFPLUS_FOLDER/hw/lib/xilinx/tcam_v1_1_0/ update
+$ cp xapp1151_Param_CAM.zip $NFPLUS_FOLDER/hw/lib/xilinx/cam_v1_1_0/
+$ make -C $NFPLUS_FOLDER/hw/lib/xilinx/cam_v1_1_0/ update
+$ cp xapp1151_Param_CAM.zip $NFPLUS_FOLDER/hw/lib/xilinx/tcam_v1_1_0/
+$ make -C $NFPLUS_FOLDER/hw/lib/xilinx/tcam_v1_1_0/ update
 ```
 
 Get [open-nic-driver](https://github.com/xilinx/open-nic-driver/) which is linux native network driver to operate open-nic shell. 
