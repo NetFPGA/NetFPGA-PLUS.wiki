@@ -1,9 +1,9 @@
 # Hardware Test
 
-Firstly, you need to compile hardware test cores.
+Firstly, you need to compile NetFPGA-PLUS hardware IP cores.
 ```
-# source NetFPGA-PLUS-dev/tools/settings.sh
-# cd NetFPGA-PLUS-dev/
+# source NetFPGA-PLUS/tools/settings.sh
+# cd NetFPGA-PLUS/
 # make
 ```
 
