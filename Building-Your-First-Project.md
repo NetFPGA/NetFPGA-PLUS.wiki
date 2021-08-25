@@ -14,7 +14,7 @@ source /[installation_folder]/Xilinx/Vivado/2020.2/settings64.sh
 ```
 
 Modify `settings.sh` to match your environment and source it.
-This file is included in NetFPGA-PLUS-dev directory.
+This file is included in `NetFPGA-PLUS/tools/settings.sh` directory.
 ```
 # vim tools/settings.sh
 ### User defined
