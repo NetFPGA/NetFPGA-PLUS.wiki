@@ -13,8 +13,8 @@ If you don't have it, download it from [Xilinx Vivado download page](https://www
 source /[installation_folder]/Xilinx/Vivado/2020.2/settings64.sh 
 ```
 
-Modify `settings.sh` to match your environment and source it.
-This file is included in `NetFPGA-PLUS/tools/settings.sh` directory.
+Modify `NetFPGA-PLUS/tools/settings.sh` to match your environment and source it.
+
 ```
 # vim tools/settings.sh
 ### User defined
