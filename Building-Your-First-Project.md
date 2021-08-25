@@ -49,7 +49,7 @@ $ cd $NFPLUS_FOLDER
 $ git submodule update --init --recursive
 ```
 
-Move to the NetFPGA-PLUS-dev directory and compile the hardware library.
+Move to the NetFPGA-PLUS directory and compile the hardware library.
 ```
 $ cd $NFPLUS_FOLDER
 $ make
