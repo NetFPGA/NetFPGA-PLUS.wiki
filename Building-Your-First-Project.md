@@ -3,7 +3,7 @@
 
 Download the project repository.
 ```
-# git clone git@github.com:NetFPGA/NetFPGA-PLUS-dev.git
+# git clone git@github.com:NetFPGA/NetFPGA-PLUS.git
 # git clone https://github.com/netfpga/NetFPGA-PLUS.git
 ```
 
@@ -34,7 +34,7 @@ export NF_PROJECT_NAME=reference_switch
 
 XAPP1511 CAM is used in Switch OPL for BCAM and router for TCAM and BCAM.
 Download [Xilinx Application 1151 CAM](https://www.xilinx.com/member/forms/download/design-license.html?cid=154257&filename=xapp1151_Param_CAM.zip) which could be found on the Xilinx website by searching for "xapp1151". 
-Copy it to two locations in the library and run command `make update` respectively.
+Copy it to two locations in the library and run command `make update` respectively (more details [here](https://github.com/NetFPGA/NetFPGA-SUME-public/wiki/NetFPGA-SUME-TCAM-IPs)).
 
 ```
 # cp xapp1151_Param_CAM.zip $NFPLUS_FOLDER/hw/lib/xilinx/cam_v1_1_0/
