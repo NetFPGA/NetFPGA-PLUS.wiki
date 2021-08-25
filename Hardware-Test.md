@@ -21,7 +21,6 @@ nf1:eth2
 For instance, port "**nf0**" is connected to port "**eth1**" and port "**nf1**" is connected to port "**eth1**", as shown in the figure below.
 ![Connection for Hardware Test](img/plus-hwtest-conn.jpeg)
 
-
 Network information can be setup by
 ${NF_PLUS}/hw/projects/${proj_name}/test/global/setup
 You can specify the IPv4 address information to the network interface.
@@ -52,12 +51,28 @@ you can test loopback test with enabled GT_LOOPBACK_REG (page 192 on [cmac_usplu
 ```
 
 ### Hardware test
+Before hardware test, please check all network interfaces are up.
+```
+ $ sudo ifconfig <iface> up
+```
+or 
+```
+ $ sudo ip link set dev <iface> up 
+```
 In hardware test, you can execute the test scripts in a following steps.
 "nf_test.py" is a script to manipulate hardware test inside NF_PLUS.
 If you want to run both_learning_sw, you can specify **"learning"** as --major and **"sw"** as --minor.
 ```
 # cd tools/scripts/
 # ./nf-test.py --major learning --minor sw  hw
+```
+Please note that if you installed NetFPGA code-base on general user space, please execute this command below. 
+```
+$ sudo -E bash -c “source /tools/Xilinx/Vivado/2020.2/settings64.sh && 
+                   source ./tools/settings.sh && 
+                   export NF_PROJECT_NAME=reference_switch && 
+                   export NF_DESIGN_DIR=${HOME}/NetFPGA-PLUS/hw/projects/$NF_PROJECT_NAME && 
+                   $NFPLUS_FOLDER/tools/scripts/nf_test.py hw --major simple --minor broadcast”
 ```
 
 | Project           | major       | minor     |
