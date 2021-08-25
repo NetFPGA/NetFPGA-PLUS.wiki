@@ -4,12 +4,13 @@
 Download the project repository.
 ```
 # git clone git@github.com:NetFPGA/NetFPGA-PLUS-dev.git
+# git clone https://github.com/netfpga/NetFPGA-PLUS.git
 ```
 
 Check that you have a proper Vivado version (2020.2).
 If you don't have it, download it from [Xilinx Vivado download page](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/2020-2.html).
 ```
-source /tools/Xilinx/Vivado/2020.2/settings64.sh 
+source /[installation_folder]/Xilinx/Vivado/2020.2/settings64.sh 
 ```
 
 Modify `settings.sh` to match your environment and source it.
@@ -74,14 +75,14 @@ Reboot the machine (may not be required in future releases)
 ### Accessing Registers
 Compile and load the driver. If this `make` failed, please make sure your version of kernel is compatible.
 ```
-$ cd NetFPGA-PLUS-dev/sw/driver
+$ cd $NFPLUS_FOLDER/sw/driver
 $ make
 $ sudo insmod open-nic-driver/onic.ko
 ```
 
 Compile the control application.
 ```
-$ cd NetFPGA-PLUS-dev/sw/app
+$ cd $NFPLUS_FOLDER/sw/app
 $ make
 ```
 
