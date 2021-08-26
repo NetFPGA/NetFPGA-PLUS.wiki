@@ -2,9 +2,9 @@
 
 Firstly, you need to compile NetFPGA-PLUS hardware IP cores.
 ```
-# source NetFPGA-PLUS/tools/settings.sh
-# cd NetFPGA-PLUS/
-# make
+$ source NetFPGA-PLUS/tools/settings.sh
+$ cd NetFPGA-PLUS/
+$ make
 ```
 
 ### Network Connections
@@ -25,7 +25,7 @@ Network information can be setup by
 ${NF_PLUS}/hw/projects/${proj_name}/test/global/setup
 You can specify the IPv4 address information to the network interface.
 
-For example, you can see the file in **${NF_PLUS}/hw/projects/reference_switch/test/global/setup**.
+For example, you can see the file in **$NF_DESIGN_DIR/test/global/setup**.
 ```
 from subprocess import Popen, PIPE
 
@@ -46,8 +46,8 @@ In reference_nic, loopback module is required. If you don't have external loopba
 you can test loopback test with enabled GT_LOOPBACK_REG (page 192 on [cmac_usplus v3_1](https://www.xilinx.com/support/documentation/ip_documentation/cmac_usplus/v3_1/pg203-cmac-usplus.pdf])) on both CMACs with NF_PLUS card.
 
 ```
-# ${NF_PLUS}/sw/app/rwaxi -a 0x8090 -w 1
-# ${NF_PLUS}/sw/app/rwaxi -a 0xc090 -w 1
+$ $NFPLUS_FOLDER/sw/app/rwaxi -a 0x8090 -w 1
+$ $NFPLUS_FOLDER/sw/app/rwaxi -a 0xc090 -w 1
 ```
 
 ### Hardware test
@@ -63,19 +63,16 @@ In hardware test, you can execute the test scripts in a following steps.
 "nf_test.py" is a script to manipulate hardware test inside NF_PLUS.
 If you want to run both_learning_sw, you can specify **"learning"** as --major and **"sw"** as --minor.
 ```
-# cd tools/scripts/
-# ./nf-test.py --major learning --minor sw  hw
+$ $NFPLUS_FOLDER/tools/scripts/nf-test.py --major learning --minor sw  hw
 ```
 Please note that if you installed NetFPGA code-base on general user space, please execute this command below. 
 ```
-$ sudo -E bash -c “source /tools/Xilinx/Vivado/2020.2/settings64.sh && 
-                   source ./tools/settings.sh && 
-                   export NF_PROJECT_NAME=reference_switch && 
-                   export NF_DESIGN_DIR=${HOME}/NetFPGA-PLUS/hw/projects/$NF_PROJECT_NAME && 
-                   $NFPLUS_FOLDER/tools/scripts/nf_test.py hw --major simple --minor broadcast”
+$ sudo bash -c “source /[instalation_dir]/Xilinx/Vivado/2020.2/settings64.sh && \
+source /[instalation_dir]/tools/settings.sh && \
+$NFPLUS_FOLDER/tools/scripts/nf_test.py hw --major simple --minor broadcast”
 ```
 
-| Project           | major       | minor     |
+| Project           | --major       | --minor     |
 | :---              |    :----:   |   :---:   |
 | reference_switch  | learning    | sw        |
 |                   | simple      | broadcast |
