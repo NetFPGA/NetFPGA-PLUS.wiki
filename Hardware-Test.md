@@ -67,9 +67,7 @@ $ $NFPLUS_FOLDER/tools/scripts/nf-test.py --major learning --minor sw  hw
 ```
 Please note that if you installed NetFPGA code-base on general user space, please execute this command below. 
 ```
-$ sudo -E bash -c “source /[instalation_dir]/Xilinx/Vivado/2020.2/settings64.sh && 
-                   source /[instalation_dir]/tools/settings.sh && 
-                   $NFPLUS_FOLDER/tools/scripts/nf_test.py hw --major simple --minor broadcast”
+$ sudo bash -c “source /[instalation_dir]/Xilinx/Vivado/2020.2/settings64.sh && source /[instalation_dir]/tools/settings.sh && $NFPLUS_FOLDER/tools/scripts/nf_test.py hw --major simple --minor broadcast”
 ```
 
 | Project           | --major       | --minor     |
