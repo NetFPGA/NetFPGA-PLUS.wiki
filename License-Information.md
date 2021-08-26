@@ -10,9 +10,17 @@ You can get the license from [here](https://www.xilinx.com/products/intellectual
 
 ### The critical warning 
 ```
-CRITICAL WARNING: [Vivado 12-2285] Cannot set LOC property of instance 'u_xilinx_wrapper/xil
-inx_nic_shell/inst/cmac_subsystem_inst/cmac_wrapper_inst/cmac_wrapper[1].cmac_inst/inst/i_cmac_usplus_1_top/cmac_usplus_inst'... Instance u_xilinx_wrapper/xilinx_nic_shell
-/inst/cmac_subsystem_inst/cmac_wrapper_inst/cmac_wrapper[1].cmac_inst/inst/i_cmac_usplus_1_top/cmac_usplus_inst can not be placed in CMACE4 of site CMACE4_X0Y7 because the bel is occupied by u_xilinx_wrapper/xilinx_nic_shell/inst/cmac_subsystem_inst/cmac_wrapper_inst/cmac_wrapper[0].cmac_inst/inst/i_cmac_usplus_0_top/cmac_usplus_inst. This could be caused by bel constraint conflict [/home/user/NetFPGA-PLUS/hw/projects/reference_switch/hw/project/reference_switch.srcs/sources_1/ip/xilinx_shell_ip/pr
-oj/cmac_usplus_1/synth/cmac_usplus_1.xdc:54]
+CRITICAL WARNING: [Vivado 12-1790] Evaluation License Warning: This design contains one or more IP cores that use separately licensed features. If the design has been configured to make use of evaluation features, please note that these features will cease to function after a certain period of time. Please consult the core datasheet to determine whether the core which you have configured will be affected. Evaluation features should NOT be used in production systems.
+
+Evaluation cores found in this design:
+   IP core 'cmac_usplus_1' (cmac_usplus_core) was generated with multiple features:
+       IP feature 'cmac_an_lt@2020.05' was enabled using a design_linking license.
+       IP feature 'cmac_usplus@2020.05' was enabled using a bought license.
+   IP core 'cmac_usplus_0' (cmac_usplus_core) was generated with multiple features:
+       IP feature 'cmac_an_lt@2020.05' was enabled using a design_linking license.
+       IP feature 'cmac_usplus@2020.05' was enabled using a bought license.
 ```
-For now, you can ignore this message.
+Since open-nic does not use AN/LT logic, you can ignore this warning.
+This warning was discussed in [the forum](https://forums.xilinx.com/t5/Ethernet/Critical-Warning-of-CMAC-example-design/td-p/847931).
+
+
