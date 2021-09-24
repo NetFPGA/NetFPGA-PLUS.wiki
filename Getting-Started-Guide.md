@@ -23,8 +23,8 @@ For any development of NetFPGA-PLUS, [Xilinx Vivado Design Suite 2020.2](https:/
 NetFPGA-PLUS uses Xilinx [open-nic-shell](https://github.com/Xilinx/open-nic-shell) for CMAC, QDMA, and system config subsystem.
 To use Xilinx CMAC IP, a license would be required. Please see this [License Information](https://github.com/NetFPGA/NetFPGA-PLUS/wiki/License-Information) page or [open-nic-shell](https://github.com/Xilinx/open-nic-shell#cmac-license) page.
 
-### Network Cables
 ### Host Motherboard
+ Please refer to [here](https://www.xilinx.com/products/boards-and-kits/alveo/qualified-servers.html)
 ### Other Stuff
 You need a micro-USB cable to access the JTAG chain or serial port of the reference design.
 
