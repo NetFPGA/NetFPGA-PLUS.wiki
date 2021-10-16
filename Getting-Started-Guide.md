@@ -31,7 +31,7 @@ You need a micro-USB cable to access the JTAG chain or serial port of the refere
 ## Section II: Get the code base for NetFPGA-PLUS
 
 ```
-$ git clone git@github.com:NetFPGA/NetFPGA-PLUS-dev.git
+$ git clone git@github.com:NetFPGA/NetFPGA-PLUS.git
 ```
 For more information about git and GitHub in general, please consult GitHub help.
 Further building instructions are referred to [here](https://github.com/NetFPGA/NetFPGA-PLUS/wiki/Building-Your-First-Project)
