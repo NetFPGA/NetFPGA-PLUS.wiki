@@ -65,9 +65,9 @@ $ make -C $NF_DESIGN_DIR/hw
 ```
 $ cd $NF_DESIGN_DIR/bitfiles
 $ xsdb
-$ connect
-$ fpga -f <name of bitfile .bit>
-$ exit
+  > connect
+  > fpga -f <name of bitfile .bit>
+  > exit
 ```
 
 Reboot the machine (may not be required in future releases)
